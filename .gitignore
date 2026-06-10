@@ -1,0 +1,8 @@
+# Object / build artifacts
+*.o
+*.out
+
+# Generated test logs
+logs/
+logovi/
+*.log
